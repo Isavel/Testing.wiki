@@ -1,3 +1,5 @@
+As is: http://www.softwaretestingclass.com/software-testing-life-cycle-stlc/
+
 ## STLC
 Following steps are involved in Software Testing Life Cycle (STLC). Each step is have its own Entry Criteria and deliverable.
 
